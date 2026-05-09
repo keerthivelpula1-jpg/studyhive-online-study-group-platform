@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <a href="/">Home</a> |
+        <a href="/about">About</a>
+    </nav>
+
+    <h1>Welcome {{ name }} 🚀</h1>
+
+    <a href="/">
+        <button>Go Back</button>
+    </a>
+
+</body>
+</html>
